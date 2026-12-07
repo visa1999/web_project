@@ -1,17 +1,15 @@
 # Advanced To-Do App
 
-A browser to-do app with categories, priorities, due dates, search and reminders. Built for the Software Engineering course at South East European University.
+A lightweight browser task list for keeping track of what is done and what still needs attention. Built as a Software Engineering course project at South East European University.
 
-**Live demo:** _[GitHub Pages link]_
+## What it does
 
-## Features
-- Add tasks with a due date, category (Work, Personal, Shopping) and priority
-- Search, and filter by category or status
-- Reminder when a task is due today
-- Simple user login (passwords are base64-encoded as a simulation, not real encryption)
+- Add tasks, mark them complete, and delete them.
+- View tasks in a single list. The page has visible date, priority, category and filter controls, but the current implementation does not use them.
+- Tasks are kept only while the page is open; refreshing resets the list.
 
-## Stack
-HTML, CSS, vanilla JavaScript. No build step.
+## Try it
 
-## Run it
-Open `index.html` in a browser.
+Open `index.html` in a browser. Add a task, choose **Complete** to cross it out, or choose **Delete** to remove it. No server, installation or login is needed.
+
+**Stack:** HTML, CSS and vanilla JavaScript.
