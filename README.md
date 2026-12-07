@@ -2,6 +2,8 @@
 
 A lightweight browser task list for keeping track of what is done and what still needs attention. Built as a Software Engineering course project at South East European University.
 
+![The app showing three example tasks, with one marked complete and action buttons next to each](docs/todo-workspace.jpg)
+
 ## What it does
 
 - Add tasks, mark them complete, and delete them.
